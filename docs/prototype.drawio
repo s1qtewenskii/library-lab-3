@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="guess-number" name="Макеты">
+    <mxGraphModel page="1" grid="1" gridSize="10" pageWidth="560" pageHeight="730">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="1. Начало игры" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="0" width="250" height="22" />
+        </mxCell>
+        <mxCell id="3" value="2. Победа" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="282" y="0" width="250" height="22" />
+        </mxCell>
+        <mxCell id="4" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="24" width="250" height="172" />
+        </mxCell>
+        <mxCell id="5" value="Угадай число" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="24" width="250" height="24" />
+        </mxCell>
+        <mxCell id="6" value="Игра     Вид     Справка" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="12" y="48" width="126" height="20" />
+        </mxCell>
+        <mxCell id="7" value="Введите целое число от 1 до 100" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="18" y="72" width="230" height="20" />
+        </mxCell>
+        <mxCell id="8" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="73" y="96" width="120" height="21" />
+        </mxCell>
+        <mxCell id="9" value="Проверить" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#f0f0f0;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="88" y="125" width="90" height="22" />
+        </mxCell>
+        <mxCell id="10" value="Число загадано" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="18" y="151" width="230" height="20" />
+        </mxCell>
+        <mxCell id="11" value="Попыток: 0" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="18" y="172" width="230" height="20" />
+        </mxCell>
+        <mxCell id="12" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="282" y="24" width="250" height="172" />
+        </mxCell>
+        <mxCell id="13" value="Угадай число" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="282" y="24" width="250" height="24" />
+        </mxCell>
+        <mxCell id="14" value="Игра     Вид     Справка" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="286" y="48" width="126" height="20" />
+        </mxCell>
+        <mxCell id="15" value="Введите целое число от 1 до 100" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="292" y="72" width="230" height="20" />
+        </mxCell>
+        <mxCell id="16" value="42" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#666666;fillColor=#eeeeee;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="347" y="96" width="120" height="21" />
+        </mxCell>
+        <mxCell id="17" value="Проверить" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#666666;fillColor=#eeeeee;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="362" y="125" width="90" height="22" />
+        </mxCell>
+        <mxCell id="18" value="Вы угадали!" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="292" y="151" width="230" height="20" />
+        </mxCell>
+        <mxCell id="19" value="Попыток: 3" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="292" y="172" width="230" height="20" />
+        </mxCell>
+        <mxCell id="20" value="3. Пункты меню" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="214" width="524" height="22" />
+        </mxCell>
+        <mxCell id="21" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="242" width="170" height="72" />
+        </mxCell>
+        <mxCell id="22" value="Игра" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="242" width="170" height="24" />
+        </mxCell>
+        <mxCell id="23" value="Новая игра&#10;Выход" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="13" y="268" width="160" height="42" />
+        </mxCell>
+        <mxCell id="24" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="185" y="242" width="170" height="72" />
+        </mxCell>
+        <mxCell id="25" value="Вид" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="185" y="242" width="170" height="24" />
+        </mxCell>
+        <mxCell id="26" value="Обычный размер&#10;Большой размер" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="268" width="160" height="42" />
+        </mxCell>
+        <mxCell id="27" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="362" y="242" width="170" height="72" />
+        </mxCell>
+        <mxCell id="28" value="Справка" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="362" y="242" width="170" height="24" />
+        </mxCell>
+        <mxCell id="29" value="Правила" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="367" y="268" width="160" height="42" />
+        </mxCell>
+        <mxCell id="30" value="4. Ошибка при вводе текста" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="334" width="250" height="22" />
+        </mxCell>
+        <mxCell id="31" value="5. Ошибка диапазона" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="282" y="334" width="250" height="22" />
+        </mxCell>
+        <mxCell id="32" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="359" width="250" height="116" />
+        </mxCell>
+        <mxCell id="33" value="Ошибка ввода" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8" y="359" width="250" height="24" />
+        </mxCell>
+        <mxCell id="34" value="Введите целое число." style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="18" y="388" width="230" height="44" />
+        </mxCell>
+        <mxCell id="35" value="OK" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#f0f0f0;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="103" y="440" width="60" height="23" />
+        </mxCell>
+        <mxCell id="36" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="282" y="359" width="250" height="116" />
+        </mxCell>
+        <mxCell id="37" value="Ошибка ввода" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="282" y="359" width="250" height="24" />
+        </mxCell>
+        <mxCell id="38" value="Число должно быть от 1 до 100." style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="292" y="388" width="230" height="44" />
+        </mxCell>
+        <mxCell id="39" value="OK" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#f0f0f0;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="377" y="440" width="60" height="23" />
+        </mxCell>
+        <mxCell id="40" value="6. Правила игры" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="495" width="250" height="22" />
+        </mxCell>
+        <mxCell id="41" value="" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="520" width="250" height="116" />
+        </mxCell>
+        <mxCell id="42" value="Правила" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;fillColor=#e9e9e9;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="520" width="250" height="24" />
+        </mxCell>
+        <mxCell id="43" value="Угадайте загаданное число от 1 до 100.&#10;После каждой попытки появится подсказка." style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="155" y="549" width="230" height="44" />
+        </mxCell>
+        <mxCell id="44" value="OK" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fontSize=11;fontColor=#222222;fillColor=#f0f0f0;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="240" y="601" width="60" height="23" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
